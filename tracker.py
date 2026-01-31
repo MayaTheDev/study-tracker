@@ -45,7 +45,7 @@ def log_session(topic, mins):
     today = datetime.now().strftime("%Y-%m-%d")
     entry = {
         "date": today,
-        "topic": topic:
+        "topic": topic,
         "duration": mins
     }
     sessions.append(entry)
