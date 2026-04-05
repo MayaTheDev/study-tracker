@@ -13,6 +13,16 @@ This tool helps me stay honest.
 - **View stats** — total hours, topics, progress
 - **Countdown** — days remaining in the 90-day challenge
 
+## Installation
+
+```bash
+git clone https://github.com/MayaTheDev/study-tracker.git
+cd study-tracker
+python tracker.py --help
+```
+
+No dependencies. Just Python 3.
+
 ## Usage
 
 ```bash
